@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuestionario sobre Tecnología</title>
+</head>
+<body>
+  <h1>Cuestionario sobre móviles y PC</h1>
+
+  <form action="respuestas.php" method="get">
+
+    <p>1️. ¿Qué sistema operativo utiliza la mayoría de ordenadores personales?</p>
+    <select name="p1">
+      <option value="macos">macOS</option>
+      <option value="windows">Windows</option>
+      <option value="linux">Linux</option>
+    </select>
+
+    <p>2️. ¿Cuál de estos teléfonos pertenece a Apple?</p>
+    <input type="radio" name="p2" value="galaxy"> Samsung Galaxy<br>
+    <input type="radio" name="p2" value="iphone"> iPhone<br>
+    <input type="radio" name="p2" value="pixel"> Google Pixel<br>
+
+    <p>3️. ¿Qué componente es el “cerebro” del ordenador?</p>
+    <input type="checkbox" name="p3" value="cpu"> CPU (Procesador)<br>
+    <input type="checkbox" name="p3" value="ram"> RAM<br>
+    <input type="checkbox" name="p3" value="disco"> Disco Duro<br>
+
+    <p>4️. ¿Cuánto es 2<sup>3</sup>?</p>
+    <input type="number" name="p4" min="0" max="20">
+
+    <p>5️. ¿Qué marca fabrica procesadores Ryzen?</p>
+    <select name="p5">
+      <option value="intel">Intel</option>
+      <option value="amd">AMD</option>
+      <option value="nvidia">NVIDIA</option>
+    </select>
+
+    <p>6️. Escribe el nombre del sistema operativo móvil de Google:</p>
+    <input type="text" name="p6" placeholder="Ejemplo: Android">
+
+    <p>7️. ¿Cuál de estos dispositivos se usa para mostrar imagen?</p>
+    <input type="checkbox" name="p7" value="monitor"> Monitor<br>
+    <input type="checkbox" name="p7" value="teclado"> Teclado<br>
+    <input type="checkbox" name="p7" value="raton"> Ratón<br>
+
+    <p>8️. ¿Cuántos bits tiene un byte?</p>
+    <input type="number" name="p8" min="1" max="16">
+
+    <p>9️. ¿Qué tipo de memoria almacena datos temporalmente?</p>
+    <input type="radio" name="p9" value="rom"> ROM<br>
+    <input type="radio" name="p9" value="ram"> RAM<br>
+    <input type="radio" name="p9" value="ssd"> SSD<br>
+
+    <p>10. Escribe el nombre de la empresa creadora de Windows:</p>
+    <input type="text" name="p10" placeholder="Ejemplo: Microsoft">
+
+    <br><br>
+    <input type="submit" value="Enviar respuestas">
+  </form>
+</body>
+</html>
